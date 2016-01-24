@@ -1,0 +1,2 @@
+Bạn đang đọc bài viết của Chiko trong series <a href="http://www.kynangseotop.ga/search/label/hoc-seo-online">khóa học tự học SEO google online miễn phí</a> theo <a href="http://www.kynangseotop.ga/search/label/seochiko">phương pháp SEOChiko</a>.<br/>
+Theo dõi nhiều bài viết hơn tại <a href="http://www.kynangseotop.ga/">SEO</a> nha!
